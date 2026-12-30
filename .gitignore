@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Secrets and credentials
+kaggle.json
+Key.txt
+access_token
+.env
+
+# Dataset and large generated files
+dataset/
+chest_xray/
+*.zip
+*.keras
+*.h5
+
+# Runtime outputs
+results/
+outputs/
+sample_images/
+models/
